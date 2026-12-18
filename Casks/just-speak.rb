@@ -1,6 +1,6 @@
 cask "just-speak" do
-  version "0.6.0"
-  sha256 "c9714a43ebf46a057a0d6ca0b32439e52dbbbd0f2faa182006c0a45d1e0bbb38"
+  version "0.7.0"
+  sha256 "da858b42431c4cea2f0edbe5e92881a0438b20673e2804295f8a1d55c74b4a61"
 
   url "https://github.com/jxu-dev-c/just-speak/releases/download/v#{version}/JustSpeak-#{version}.zip"
   name "just-speak"
