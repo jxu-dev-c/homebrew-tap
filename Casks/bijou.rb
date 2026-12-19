@@ -1,10 +1,10 @@
 cask "bijou" do
-  version "0.2.95-bijou.7"
-  sha256 "44c6a8a3a1a85c14b51bf31254011b2daa9878d2cbe471e13cfc687daf0b9369"
+  version "0.2.95-bijou.8"
+  sha256 "44172aa03b84a6917b37be5ba85e47cad55495344ea68cd4465eaeaffd1b3fb1"
 
   url "https://github.com/jxu-dev-c/Bijou/releases/download/v#{version}/Bijou-#{version}.zip"
   name "Bijou"
-  desc "Pocket theater for YouTube, TikTok, and beyond"
+  desc "Pocket theater for YouTube and Bilibili"
   homepage "https://github.com/jxu-dev-c/Bijou"
 
   depends_on arch: :arm64
