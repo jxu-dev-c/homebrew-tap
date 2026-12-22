@@ -1,16 +1,17 @@
 cask "bijou" do
-  version "0.2.95-bijou.10"
-  sha256 "a7c2512ef9eb2cc07a98d77024bf7bea81064040e57b663db6688841558b7d31"
+  version "0.2.95-bijou.11"
+  sha256 "cd057eb330a89491080a919bab8bf152c82d51fac2af54b51ddcea815b08e68c"
 
   url "https://github.com/jxu-dev-c/Bijou/releases/download/v#{version}/Bijou-#{version}.zip"
   name "Bijou"
-  desc "Pocket theater for YouTube and Bilibili"
+  desc "Native video client for Bilibili and YouTube"
   homepage "https://github.com/jxu-dev-c/Bijou"
 
   depends_on arch: :arm64
   depends_on macos: :ventura
 
   app "Bijou.app"
+  binary "#{appdir}/Bijou.app/Contents/Helpers/bijou"
 
   # signed ad hoc, not notarized
   postflight_steps do
