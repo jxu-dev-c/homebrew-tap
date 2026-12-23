@@ -1,6 +1,6 @@
 cask "bijou" do
-  version "0.2.95-bijou.12"
-  sha256 "c8bc871bc8c7555a6b9bb6a6d9c546c0b0429cadd629838661a7911fceaa9ce9"
+  version "0.2.95-bijou.13"
+  sha256 "563bbfa734e86825ee978d29615ef4f70864f1c5689edf3cba0858ed8229b953"
 
   url "https://github.com/jxu-dev-c/Bijou/releases/download/v#{version}/Bijou-#{version}.zip"
   name "Bijou"
